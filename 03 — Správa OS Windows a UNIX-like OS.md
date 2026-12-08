@@ -1,0 +1,169 @@
+#SW 
+#maturita
+# Správa Operačních Systémů Windows a UNIX-like OS
+- možnosti správy operačního systému Windows pomocí systémových nástrojů v grafickém a textovém rozhraní,
+- možnosti správy UNIX-like OS pomocí systémových nástrojů v grafickém a textovém rozhraní,
+- možnosti a konfigurace přístupu v režimu správce pro běžné uživatele, příkaz sudo a jeho konfigurace.
+# Správa Windows
+## Grafické Nástroje
+- Ovládací panely
+	- Systém a zabezpečení — Zabezpečení: Firewall, systém, zabezpečení a údržba...
+	- Síť a internet — Konfigurace a řešení problémů s připojením k síti a se sdílení souborů
+	- Hardware a zvuk — Tiskárny, zařízení médií, napájení a mobility
+	- Programy — Nainstalované programy, aktualizace Windows, možnost odstranění
+	- Uživatelské účty — Řízení účtů
+	- Usnadnění přístupu — Pro handicapované uživatele
+	- Hodiny a oblast — Nastavení času a data včetně formátu
+	- Vzhled a přizpůsobení — Konfigurace hlavního panelu a navigace, průzkumníka souborů, dostupné fonty
+	- Položka Nástroje pro správu (Nástroje WIndows)
+		- Soubor nástrojů pro sledování a konfiguraci činnosti OS
+- MMC (Microsoft Management Console)
+	- Tvorba vlastní konzoly pro správu
+		- Přidávají se moduly snap-in
+	- Moduly
+		- Správa počítače (systémové nástroje, úložiště, služby a aplikace)
+		- Prohlížeč událostí (obsaženo ve správě PC)
+			- Události: Informace, Upozornění, Chyba, Kritická, Úspěšný audit (událost týkající se zabezpečení), Neúspěšný audit (například neúspěšné přihlášení)
+		- Místní uživatelé a skupiny (obsaženo ve správě PC)
+			- Tvorba a správa uživatelů, skupin a oprávnění skupin
+			- Výchozí skupiny: Administrators, Users, Guests (dočasný profil)
+		- Sledování výkonu (obsaženo ve správě PC)
+		- Služba komponent a zdroje dat (Component Services)
+			- Správa a konfigurace komponent modelu COM (Component Object Model)
+		- Služby
+			- Možnost správy všech služeb v místním i vzdáleném počítači
+			- Služba — Aplikace, která běží na pozadí a plní určitý úkol
+		- Správa tisku — Podrobný přehled všech tiskáren
+			- *Windows Server, Pro, Enterprise a Ultimate*
+		- Správce zařízení
+			- Možnost povolení, zakázání a odinstalování HW, správa ovladačů
+		- Zdroje dat (ODBC Data Source Administrator — Open DB Connectivity)
+		- Diagnostika paměti Windows
+			- Naplánování testu RAM při příštím spuštění (výsledky v prohlížeči událostí)
+		- Systémové informace (`msinfo32`)
+			- Informace o místním PC, SW, ovladačích, HW konfigurace a komponentách
+		- Konfigurace systému (`msconfig`)
+			- Zjišťování problémů, které zabraňují úspěšnému zavedení OS
+				- Obecné — Typ spuštění OS
+				- Spuštění počítače — Možnost výběru verze OS pro zavedení (či zavedení v nouzovém režimu)
+				- Služby — Možnost zákazu zavedení určité služby
+				- Po spuštění — Dnes odkazuje na správce úloh
+				- Nástroje — Seznam nástrojů pro diagnostiku a nápovědy pro řešení problémů
+		- Regedit
+			- Ve Windows se každé nastavená ukládá do registru
+				- Hierarchická struktura klíčů a podklíčů
+				- V podobě DB souborů označovaných jako hive
+				- Každý klíč má hodnotu (název, datový typ a nastavení či data spojená s hodnotou)
+		- DxDiag (DirectX Diagnostic Tool)
+			- Podrobnosti týkající se všech komponent a ovladačů DirectX
+			- Definuje rozhraní pro 2D a 3D grafiku, zvuk, encodery a decodery
+		- Správa disků
+			- Stav disku
+				- Cizí — Dynamický disk byl do počítače přesunut z jiného počítače
+				- V pořádku — Svazek v pořádku
+				- Inicializuje se — Základní disk převáděn na dynamický
+				- Chybí — Dynamický disk poškozen, vypnut nebo odpojen
+				- Neinicializován
+				- Online — Dynamický disk v pohodě
+				- Online (chyby) — Chyby I/O
+				- Offline — Poškozený nebo nedostupný dynamický disk
+				- Vadný — Chyba HW, poškození nebo chyby I/O
+			- Připojení Jednotky
+				- Lze provést v exploreru
+			- Přidání diskových polí (RAID 0, 1, 5)
+				- Musí být k dispozici více inicializovaných dynamických disků
+			- Optimalizace (defragmentace)
+			- Kontrola chyb na disku
+- Instalace a konfigurace aplikací
+	- Před instalací ověřit požadavky
+	- Způsoby
+		- Attended
+		- Silent or unattended
+		- Scheduled or automated
+		- Clean
+		- Network
+	- Internetový obchod microsoft store
+- Režim kompatibility
+- Odinstalování nebo změna programu — Nástroj `Programy a funkce` v ovládacích panelech
+- Správce úloh
+- Správce serveru
+	- Konfigurace serveru, nastavení časových zón, síťového připojení, názvu serveru, aktivace, instalace rolí a funkcí
+## Textové Nástroje
+- Powershell
+	- Skriptování a automatizace
+		- PowerShell ISE
+	- cmdlety — Drobné aplikace zastupující příkazy
+- `cmd`
+	- Standard před powershellem
+	- `help`, `exit`, `dir`, `cd`, `md`, `rd`, `move`, `ren`, `type`, `more`, `del`, `copy`, `xcopy`, `robocopy`, `move`, `chkdsk`, `format`, `diskpart`, `tasklist`, `taskkill`, `dism`, `sfc`, `shutdown`, `gpupdate`, `gpresult`, `net use`, `net user`
+	- `<drive>:` — Přepnutí disku
+	- `>` — Přesměrování do souboru
+- Zástupné znaky
+	- `*`, `?`
+# Unix-like OS
+## Grafické
+- Záleží na desktop environmentu
+	- GNOME,
+	- KDE Plasma
+	- *Xfce*
+- File Manager — Nautilus, **dolphin**, thunar, *konqueror*
+- Správa disků
+	- `gparted` — GUI parted
+	- GNOME Disks: disky, oddíly, formátování
+- System settings
+- Terminal
+	- Textový nástroj pro spouštění příkazů
+## Textové
+- `ls`, `cd`, `cp`, `mv`, `rm`, `mkdir`
+- Správa balíčků
+	- Low-level
+		- Debian: `dpkg`
+		- CentOS: `rpm`
+	- High-level
+		- Debian: `apt`
+		- CentOS: `yum`
+- `df`, `du` (které soubory zabírají nejvíce místa)
+- `free` (RAM)
+- `ps`, `pstree`, `kill`, `top` (Správa procesů)
+- Síť
+	- `hostname` nebo `hostnamectl`
+	- `ip`
+		- `addr add`
+		- `link set <nic> { up|down }`
+		- `route list`
+	- `/etc/hosts`
+	- `/etc/resolv.conf`
+	- `dhclient`
+- `fdisk` nebo `gdisk`
+- `mkfs.<fs>`, `mkswap`
+- `mount`, `swapon`, `/etc/fstab`
+- `mdadm` (RAID)
+- `dd`, `tar`, `rsync` (zálohování)
+- `tar`, `gzip`, `bzip2`, `xz` (archivace a komprese)
+- `find` a `locate`
+- `pvcreate`, `lvcreate`, `vgcreate` (LVM)
+- `adduser`, `useradd`, `id`, `groups`, `groupadd`, `passwd`, `su`, `sudo`
+	- `/etc/passwd`
+- Oprávnění
+	- `chmod`, `chown` 
+	- ACL
+		- `getfacl`, `setfacl`
+- Kvóty
+	- `usrquota`, `grpquota`
+	- `quotacheck`, `quotaon`, `edquota`, `repquota`
+### Nápověda
+![[02 — Základní Charakteristiky a Principy Ovládání Operačního Systému Windows a UNIX-like OS#Nápověda]]
+# `sudo`
+- Umožňuje běžným uživatelům spouštět příkazy s oprávněními jiného uživatele (nejčastěji `root`)
+- `/etc/sudoers`
+	- Upravovat příkazem `visudo` (kontroluje syntax)
+```
+username host=(user:group) tag:commands
+```
+- `username` — Na koho platí
+	- Skupina začíná na `%`
+- `host` — Hostitelé, na kterým může příkazy spouštět
+- `user` — Jako jaký uživatel
+- `group` — Jako jaká skupina
+- `tag` — Možnosti jako `NOPASSWD`
+- `commands` — Které příkazy
